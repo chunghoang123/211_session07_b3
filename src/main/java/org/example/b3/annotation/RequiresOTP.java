@@ -1,4 +1,9 @@
 package org.example.b3.annotation;
 
-public class RequiresOTP {
+import java.lang.annotation.*;
+
+@Target(ElementType.METHOD)
+@Retention(RetentionPolicy.RUNTIME)
+@Documented
+public @interface RequiresOTP {
 }
